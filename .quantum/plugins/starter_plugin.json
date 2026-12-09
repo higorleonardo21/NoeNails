@@ -1,0 +1,70 @@
+{
+  "id": "quantum_starter_plugin",
+  "name": "Quantum Starter Plugin (Пример)",
+  "version": "1.0.0",
+  "description": "Демонстрационный плагин: кастомные иконки, команды терминала и ИИ-помощник",
+  "author": "QuantumIDE Team",
+  "isEnabled": true,
+  "folderIcons": {
+    "controllers": {
+      "icon": "zap",
+      "color": "#FF9800"
+    },
+    "models": {
+      "icon": "package",
+      "color": "#00BCD4"
+    },
+    "widgets": {
+      "icon": "palette",
+      "color": "#E91E63"
+    }
+  },
+  "fileIcons": {},
+  "terminalCommands": [
+    {
+      "name": "Pub Get",
+      "command": "flutter pub get",
+      "icon": "package",
+      "description": "Загрузить зависимости"
+    },
+    {
+      "name": "Format Code",
+      "command": "dart format lib/",
+      "icon": "sparkles",
+      "description": "Форматировать код"
+    }
+  ],
+  "customButtons": [
+    {
+      "id": "btn_quick_format",
+      "label": "Format",
+      "icon": "sparkles",
+      "action": "command",
+      "payload": "dart format lib/",
+      "tooltip": "Автоформатирование кода (dart format lib/)"
+    }
+  ],
+  "customBots": [
+    {
+      "id": "flutter_assistant",
+      "name": "Flutter Эксперт",
+      "avatarIcon": "brain",
+      "role": "Flutter Expert",
+      "description": "Помогает писать чистый и производительный Flutter-код",
+      "systemPrompt": "Ты — профессиональный Flutter инженер. Пиши лаконичный, оптимизированный код с const и комментариями на русском.",
+      "initialGreeting": "Привет! Чем я могу помочь вам сегодня?"
+    }
+  ],
+  "disabledTabs": [],
+  "customTabs": [],
+  "terminalLayout": {
+    "showVirtualKeys": true,
+    "showActionBar": true,
+    "isCompact": false,
+    "keyHeight": 29.0,
+    "keyFontSize": 11.0,
+    "keys": [],
+    "panelTabsOrder": [],
+    "disabledPanelTabs": []
+  }
+}

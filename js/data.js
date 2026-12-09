@@ -9,7 +9,7 @@
 const NOENAILS_DATA = {
   // Número real con código de país (sin +, espacios ni guiones).
   // Ejemplo México: "5215512345678" | Colombia: "573001234567" | España: "34600123456"
-  whatsappNumber: "5210000000000",
+  whatsappNumber: "59172071373",
 
   // Tarjetas de servicios y precios
   services: [
@@ -56,32 +56,32 @@ const NOENAILS_DATA = {
   // (ej. "assets/img/diseno-1.jpg") y se mostrará automáticamente la imagen real.
   gallery: [
     {
-      title: "Foto 1",
-      subtitle: "French Nude",
+      title: "Kapin Gel",
+      subtitle: "Kapin Gel",
       tone: "tone-1",
-      image: "",
-      alt: "Manicura French Nude",
+      image: "assets/img/image_01.jpg",
+      alt: "Kapin Gel",
     },
     {
-      title: "Foto 2",
-      subtitle: "Efecto Glazed",
+      title: "Esmaltado Semipermanente",
+      subtitle: "Esmaltado SemiPermanente",
       tone: "tone-2",
-      image: "",
-      alt: "Uñas con efecto Glazed",
+      image: "assets/img/img_02.jpg",
+      alt: "Esmaltado",
     },
     {
-      title: "Foto 3",
+      title: "Soft Gel",
       subtitle: "Soft Gel Minimal",
       tone: "tone-3",
-      image: "",
-      alt: "Extensiones Soft Gel estilo minimal",
+      image: "assets/img/img_03.jpg",
+      alt: "Extensiones Soft Gel estilo diseño",
     },
     {
-      title: "Foto 4",
+      title: "Esmaltado Gel",
       subtitle: "Nail Art Floral",
       tone: "tone-4",
-      image: "",
-      alt: "Diseño de Nail Art floral",
+      image: "assets/img/img_04.jpg",
+      alt: "Diseño de Nail ",
     },
   ],
 
@@ -94,8 +94,7 @@ const NOENAILS_DATA = {
 
   // Ubicación y redes sociales (puedes agregar `url` opcional si quieres enlace clicable)
   contact: [
-    { label: "Zona:", value: "Tu ciudad / barrio aquí" },
-    { label: "Instagram:", value: "@noenails", url: "" },
+    { label: "Zona:", value: "B/ Virgen de Cotoca, Calle Entel" },
     { label: "TikTok:", value: "@noenails", url: "" },
   ],
 };
